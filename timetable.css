@@ -5,12 +5,14 @@ body{
     text-align: center;
     align-items: center;
     justify-content: center;
+    background-color: gray;
+    color: white;
 }
 table{
     height: auto;
     width: auto;
-    background-color:white;
-    border: 5px groove gray;
+    background-color:gray;
+    border: 5px groove white;
     border-collapse: collapse;
     /* padding: 5px; */
     display: inline-block;
@@ -29,18 +31,19 @@ th{
     width: 180px;
     border-collapse: collapse;
     letter-spacing: 6px;
-    border: 1px solid black;
+    border: 1px solid white;
     text-align: center;
 }
 #tr1{
     color: rgb(134, 21, 21);
+    background: aqua;
 }
 .td{
-    color:blueviolet;
+    color:yellowgreen;
 }
 td{
     border-collapse: collapse;
-    border: 1px solid black;
+    border: 1px solid white;
     padding: 5px;
 }
 
